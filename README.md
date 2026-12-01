@@ -73,3 +73,10 @@ The Order buttons (dock and footer) open the menu while the cart is empty and go
 - `source/store/`: menu data, product builder, photo crop script, logo/font assets uploaded to the store.
   Product photos are the client's own, cropped and upscaled only (no blurring).
 - Theme code lives in the Shopify theme itself (`sections/alp-*.liquid`, `blocks/alp-addons.liquid`, `assets/alp.css`, `assets/alp.js`, `DESIGN.md`).
+
+## PDF menu
+`09_Menu_PDF/ALaPorte_Menu.pdf`: A4 portrait, 10 pages: cover, "Le Menu" price list at a glance, the 13 items with photos,
+sizes, prices (EGP) and add-ons, the add-ons panel, and "How to order" with the QR to `https://kliktick.com/a-la-porte`.
+RGB, for sharing on WhatsApp/Instagram and office printing (no bleed). `Menu_Preview.jpg` shows all pages.
+Source: `source/store/menu_pdf/` (`python3 menu_pdf.py && node render_menu.js`); prices and copy come from
+`source/store/menu.json` and `source/store/products.py`.

@@ -1,0 +1,29 @@
+{
+  "currency": "EGP",
+  "items": [
+    {"n": 1,  "title": "Medium Tray", "size": "30 × 40 cm", "price": 2350,
+     "addons": [["Smoked salmon", 450], ["Balloon", 150], ["Mini cake", 150]]},
+    {"n": 2,  "title": "Large Tray", "size": "40 × 60 cm", "price": 2500,
+     "addons": [["Smoked salmon", 450], ["Cake", 900], ["Mini cake", 150], ["Fruit platter", 250], ["Balloon", 150]]},
+    {"n": 3,  "title": "Heart-Shaped Platter", "size": "40 × 40 cm", "price": 2350,
+     "addons": [["Smoked salmon", 450], ["Mini cake", 150], ["Balloon", 150]]},
+    {"n": 4,  "title": "X-Large Premium Heart Platter", "size": "45 × 45 cm", "price": 3000,
+     "includes": "Smoked salmon (double portion), premium cheese and Lebanese bakery"},
+    {"n": 5,  "title": "Charcuterie Board", "size": "40 cm", "price": 3000},
+    {"n": 6,  "title": "Seafood Round Platter", "size": "40 cm", "price": 4200},
+    {"n": 7,  "title": "Letter Platter", "size": "40 cm long", "price": 2350,
+     "addons": [["Smoked salmon", 450], ["Mini cake", 150], ["Balloon", 150]]},
+    {"n": 8,  "title": "Seafood Letter Platter", "size": "40 cm long", "price": 4200},
+    {"n": 9,  "title": "Fruit Platter", "size": "40 cm", "price": 2500,
+     "variants": [["Classic", 2500], ["With pineapple", 2800]]},
+    {"n": 10, "title": "Candy Letter Platter", "size": "30 cm long", "price": 600},
+    {"n": 11, "title": "Chocolate Box", "variants": [["Large", 3200], ["X-Large", 3500]]},
+    {"n": 12, "title": "Breakfast Basket", "variants": [["Small", 1850], ["Medium", 2250], ["Large", 2700]]},
+    {"n": 13, "title": "Fruit Basket", "size": "Large", "price": 3000}
+  ],
+  "photos_received": [1, 2, 7, 9, 13],
+  "privacy_notes": {
+    "1": "Framed photo of a person and a card with personal names: crop or soften before publishing.",
+    "2": "Framed family photo and a baby photo on the balloon tag: crop or soften before publishing."
+  }
+}

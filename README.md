@@ -68,6 +68,7 @@ door intro and hero, the "We deliver happiness" slogan served on the logo's tray
 signature platter, "Le Menu" price list, ritual steps, brand footer (with the "Powered by najmarketing.co"
 credit), compact collection pages with swipeable category chips, and product add-ons with a personal note.
 On phones a floating quick-links dock (Home, Menu, Gifts, Order) steps aside on scroll down and returns on scroll up.
+The Order buttons (dock and footer) open the menu while the cart is empty and go straight to checkout, with an item count, once it has something in it.
 - `08_Store_Preview/`: page previews (desktop and phone), a phone walk-through and a recording of the door intro.
 - `source/store/`: menu data, product builder, photo crop script, logo/font assets uploaded to the store.
   Product photos are the client's own, cropped and upscaled only (no blurring).

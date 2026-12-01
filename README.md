@@ -64,8 +64,11 @@ All food is the client's own photography (cut-outs, crops, gentle grade). Higgsf
 
 ## Online store (Shopify)
 The store theme (Horizon) carries the À La Porte redesign, published live at https://b547yg-hu.myshopify.com:
-door intro and hero, collection doorways, signature platter, "Le Menu" price list, ritual steps,
-brand footer, collection header, and product add-ons with a personal note.
-- `08_Store_Preview/`: page previews and a recording of the door intro.
-- `source/store/`: menu data, product builder, photo cleanup script, logo/font assets uploaded to the store.
+door intro and hero, the "We deliver happiness" slogan served on the logo's tray, collection doorways,
+signature platter, "Le Menu" price list, ritual steps, brand footer (with the "Powered by najmarketing.co"
+credit), compact collection pages with swipeable category chips, and product add-ons with a personal note.
+On phones a floating quick-links dock (Home, Menu, Gifts, Order) steps aside on scroll down and returns on scroll up.
+- `08_Store_Preview/`: page previews (desktop and phone), a phone walk-through and a recording of the door intro.
+- `source/store/`: menu data, product builder, photo crop script, logo/font assets uploaded to the store.
+  Product photos are the client's own, cropped and upscaled only (no blurring).
 - Theme code lives in the Shopify theme itself (`sections/alp-*.liquid`, `blocks/alp-addons.liquid`, `assets/alp.css`, `assets/alp.js`, `DESIGN.md`).

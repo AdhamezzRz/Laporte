@@ -185,10 +185,16 @@
     7,
     8,
     9,
+    10,
+    11,
+    12,
     13
   ],
   "privacy_notes": {
     "1": "Framed photo of a person and a card with personal names: crop or soften before publishing.",
-    "2": "Framed family photo and a baby photo on the balloon tag: crop or soften before publishing."
+    "2": "Framed family photo and a baby photo on the balloon tag: crop or soften before publishing.",
+    "1_b": "Framed photo of a person and a handwritten card: crop or soften.",
+    "11": "Both chocolate boxes are covered with personal photos of real people and a framed photo: these must be softened/replaced before publishing.",
+    "12": "Framed family photo, a personal anniversary card, and old-logo stickers: crop or soften."
   }
 }

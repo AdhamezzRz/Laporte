@@ -63,7 +63,7 @@ All food is the client's own photography (cut-outs, crops, gentle grade). Higgsf
 - `ALaPorte_Social_Card_Served_55x85mm.pdf`: **final card (concept A "Served")**, 55 × 85 mm portrait, CMYK, 3 mm bleed. p1 front, p2 back. Single QR → `https://kliktick.com/a-la-porte` (redrawn as vector in burgundy #550b18 / C25 M100 Y78 K50, decode-verified). Source: `source/v2/card_served.py`.
 
 ## Online store (Shopify)
-The store theme (Horizon) carries the À La Porte redesign as a saved, unpublished version:
+The store theme (Horizon) carries the À La Porte redesign, published live at https://b547yg-hu.myshopify.com:
 door intro and hero, collection doorways, signature platter, "Le Menu" price list, ritual steps,
 brand footer, collection header, and product add-ons with a personal note.
 - `08_Store_Preview/`: page previews and a recording of the door intro.

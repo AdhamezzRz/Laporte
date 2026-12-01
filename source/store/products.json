@@ -1,0 +1,823 @@
+[
+ {
+  "title": "Medium Tray",
+  "handle": "medium-tray",
+  "productType": "Tray",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "trays",
+   "occasions",
+   "breakfast"
+  ],
+  "descriptionHtml": "<p>A wooden tray set like a little celebration: hand-cut fruit and cucumber roses, cheeses and cold cuts, warm croissants and bread rolls, honey, jam and fresh juice, finished with flowers and a ribbon.</p><p>Perfect for birthdays, get-well wishes and thank-yous. Tell us the occasion and we’ll style it to match.</p><p><strong>Size:</strong> 30 × 40 cm</p><p><strong>Make it extra:</strong> add smoked salmon, a balloon, a mini cake.</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114620_92d42fa3-1ebf-4875-8c27-bba64f367b1e.png",
+    "alt": "Medium celebration tray with flowers, croissants, cheeses and fruit",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-medium-tray-1.png"
+   },
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114621_560fd0e7-2e1a-4b81-b426-6958bf55f212.png",
+    "alt": "Medium get-well tray with flowers, pastries and fresh fruit",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-medium-tray-2.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "30 × 40 cm"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "30 × 40 cm"
+     }
+    ],
+    "price": "2350.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Medium Tray | À La Porte",
+   "description": "A wooden tray set like a little celebration: hand-cut fruit and cucumber roses, cheeses and cold cuts, warm croissants and bread rolls, honey, jam and fres"
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "add_ons",
+    "type": "list.product_reference",
+    "value": "[\"gid://shopify/Product/15495113605433\", \"gid://shopify/Product/15495114490169\", \"gid://shopify/Product/15495117078841\"]"
+   }
+  ]
+ },
+ {
+  "title": "Large Tray",
+  "handle": "large-tray",
+  "productType": "Tray",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "trays",
+   "occasions",
+   "breakfast"
+  ],
+  "descriptionHtml": "<p>Our most generous tray: waffles and croissants, a cheese and cold-cut board with lemon and salami roses, mango, figs and grapes, nuts, honey and jam, with fresh flowers on the side.</p><p>Made for the big moments: a new baby, an anniversary, a birthday morning.</p><p><strong>Size:</strong> 40 × 60 cm</p><p><strong>Make it extra:</strong> add smoked salmon, a cake, a mini cake, a fruit platter, a balloon.</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114624_3257991c-6b6e-49bb-905c-a11415e5a53d.png",
+    "alt": "Large pink celebration tray with fruit, waffles, croissants and flowers",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-large-tray-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "40 × 60 cm"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "40 × 60 cm"
+     }
+    ],
+    "price": "2500.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Large Tray | À La Porte",
+   "description": "Our most generous tray: waffles and croissants, a cheese and cold-cut board with lemon and salami roses, mango, figs and grapes, nuts, honey and jam, with "
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "add_ons",
+    "type": "list.product_reference",
+    "value": "[\"gid://shopify/Product/15495113605433\", \"gid://shopify/Product/15495117537593\", \"gid://shopify/Product/15495117078841\", \"gid://shopify/Product/15495117963577\", \"gid://shopify/Product/15495114490169\"]"
+   }
+  ]
+ },
+ {
+  "title": "Heart-Shaped Platter",
+  "handle": "heart-shaped-platter",
+  "productType": "Platter",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "platters",
+   "hearts",
+   "occasions"
+  ],
+  "descriptionHtml": "<p>A heart, filled to the edges: salami, grapefruit and lemon roses, cheeses, croissants and waffles, kiwi, figs and berries, dips, nuts and a little something sweet.</p><p>Say it with a platter.</p><p><strong>Size:</strong> 40 × 40 cm</p><p><strong>Make it extra:</strong> add smoked salmon, a mini cake, a balloon.</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114627_c10eaa1c-8b07-4dbc-81f5-52f10efa94f6.png",
+    "alt": "Heart-shaped platter with salami rose, grapefruit rose, croissants, waffles and fruit",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-heart-shaped-platter-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "40 × 40 cm"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "40 × 40 cm"
+     }
+    ],
+    "price": "2350.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Heart-Shaped Platter | À La Porte",
+   "description": "A heart, filled to the edges: salami, grapefruit and lemon roses, cheeses, croissants and waffles, kiwi, figs and berries, dips, nuts and a little somethin"
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "add_ons",
+    "type": "list.product_reference",
+    "value": "[\"gid://shopify/Product/15495113605433\", \"gid://shopify/Product/15495117078841\", \"gid://shopify/Product/15495114490169\"]"
+   }
+  ]
+ },
+ {
+  "title": "X-Large Premium Heart Platter",
+  "handle": "x-large-premium-heart-platter",
+  "productType": "Platter",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "platters",
+   "hearts",
+   "premium",
+   "occasions"
+  ],
+  "descriptionHtml": "<p>Our signature heart, made premium. Includes a double portion of smoked salmon, premium cheeses and Lebanese bakery, with cold-cut roses, finger sandwiches, dips, fresh fruit and croissants.</p><p>For the moments that deserve a little more.</p><p><strong>Size:</strong> 45 × 45 cm</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114629_f390edc5-d5b3-4da4-be9e-cb6b99e569f0.png",
+    "alt": "Extra-large premium heart platter with smoked salmon, premium cheeses and Lebanese bakery",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-x-large-premium-heart-platter-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "45 × 45 cm"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "45 × 45 cm"
+     }
+    ],
+    "price": "3000.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "X-Large Premium Heart Platter | À La Porte",
+   "description": "Our signature heart, made premium. Includes a double portion of smoked salmon, premium cheeses and Lebanese bakery, with cold-cut roses, finger sandwiches,"
+  }
+ },
+ {
+  "title": "Charcuterie Board",
+  "handle": "charcuterie-board",
+  "productType": "Platter",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "platters",
+   "gatherings"
+  ],
+  "descriptionHtml": "<p>A round board made for sharing: salami roses and cured meats, soft and aged cheeses, dragon fruit, figs and grapes, toasts and savoury bites, olives, honey and nuts.</p><p>Bring it to the table and let the evening begin.</p><p><strong>Size:</strong> 40 cm</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114630_0c57b9cc-2d68-4793-b770-db219693b36f.png",
+    "alt": "Round charcuterie board with salami roses, cheeses, dragon fruit, figs and toasts",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-charcuterie-board-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "40 cm"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "40 cm"
+     }
+    ],
+    "price": "3000.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Charcuterie Board | À La Porte",
+   "description": "A round board made for sharing: salami roses and cured meats, soft and aged cheeses, dragon fruit, figs and grapes, toasts and savoury bites, olives, honey"
+  }
+ },
+ {
+  "title": "Seafood Round Platter",
+  "handle": "seafood-round-platter",
+  "productType": "Platter",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "platters",
+   "seafood",
+   "gatherings"
+  ],
+  "descriptionHtml": "<p>A ring of shrimp skewers around smoked-salmon roses, crab sticks, finger sandwiches, cherry tomatoes and fresh dill, with dips and a lemon rose at its heart.</p><p><strong>Size:</strong> 40 cm</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114632_a08e592d-f400-4ce4-a565-3254f5bd2c6f.png",
+    "alt": "Round seafood platter with shrimp skewers, smoked salmon roses and finger sandwiches",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-seafood-round-platter-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "40 cm"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "40 cm"
+     }
+    ],
+    "price": "4200.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Seafood Round Platter | À La Porte",
+   "description": "A ring of shrimp skewers around smoked-salmon roses, crab sticks, finger sandwiches, cherry tomatoes and fresh dill, with dips and a lemon rose at its hear"
+  }
+ },
+ {
+  "title": "Letter Platter",
+  "handle": "letter-platter",
+  "productType": "Platter",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "platters",
+   "letters",
+   "occasions"
+  ],
+  "descriptionHtml": "<p>Their initial, filled with good things: salami and fruit roses, cheeses, croissants and waffles, fresh fruit, dips and nuts.</p><p>Tell us the letter when you order.</p><p><strong>Size:</strong> 40 cm long</p><p><strong>Make it extra:</strong> add smoked salmon, a mini cake, a balloon.</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114634_d260cbe4-dbdf-46c1-8a6c-bc2e692ecb07.png",
+    "alt": "Letter-shaped platter with salami rose, croissants, fruit and cheeses",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-letter-platter-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "40 cm long"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "40 cm long"
+     }
+    ],
+    "price": "2350.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Letter Platter | À La Porte",
+   "description": "Their initial, filled with good things: salami and fruit roses, cheeses, croissants and waffles, fresh fruit, dips and nuts."
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "add_ons",
+    "type": "list.product_reference",
+    "value": "[\"gid://shopify/Product/15495113605433\", \"gid://shopify/Product/15495117078841\", \"gid://shopify/Product/15495114490169\"]"
+   }
+  ]
+ },
+ {
+  "title": "Seafood Letter Platter",
+  "handle": "seafood-letter-platter",
+  "productType": "Platter",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "platters",
+   "letters",
+   "seafood"
+  ],
+  "descriptionHtml": "<p>A letter, the seafood way: shrimp skewers, smoked-salmon roses, finger sandwiches, herb butter and crackers, dips, kiwi and lemon and cucumber roses.</p><p>Tell us the letter when you order.</p><p><strong>Size:</strong> 40 cm long</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114638_6c5afd65-059a-4872-9209-2db2dd291afd.png",
+    "alt": "Letter-shaped seafood platter with shrimp, smoked salmon, herb butter and sandwiches",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-seafood-letter-platter-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "40 cm long"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "40 cm long"
+     }
+    ],
+    "price": "4200.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Seafood Letter Platter | À La Porte",
+   "description": "A letter, the seafood way: shrimp skewers, smoked-salmon roses, finger sandwiches, herb butter and crackers, dips, kiwi and lemon and cucumber roses."
+  }
+ },
+ {
+  "title": "Fruit Platter",
+  "handle": "fruit-platter",
+  "productType": "Platter",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "platters",
+   "fruit"
+  ],
+  "descriptionHtml": "<p>Hand-carved, hand-arranged seasonal fruit: melon baskets, grapes, kiwi, oranges, berries, stone fruit and more.</p><p>Choose with pineapple for the full showpiece.</p><p><strong>Size:</strong> 40 cm</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114640_59356273-17e9-496e-a87d-1a22b533ec0c.png",
+    "alt": "Fruit platter with carved melon, pineapple, grapes, kiwi and berries",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-fruit-platter-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Style",
+    "values": [
+     {
+      "name": "Classic"
+     },
+     {
+      "name": "With pineapple"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Style",
+      "name": "Classic"
+     }
+    ],
+    "price": "2500.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Style",
+      "name": "With pineapple"
+     }
+    ],
+    "price": "2800.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 2
+   }
+  ],
+  "seo": {
+   "title": "Fruit Platter | À La Porte",
+   "description": "Hand-carved, hand-arranged seasonal fruit: melon baskets, grapes, kiwi, oranges, berries, stone fruit and more."
+  }
+ },
+ {
+  "title": "Candy Letter Platter",
+  "handle": "candy-letter-platter",
+  "productType": "Sweets",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "sweets",
+   "letters",
+   "kids"
+  ],
+  "descriptionHtml": "<p>Their letter in rainbow rows of gummies and sweets. A party favourite.</p><p>Tell us the letter when you order.</p><p><strong>Size:</strong> 30 cm long</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114641_cd3e82c4-07e4-41c0-9627-ede683a3b203.png",
+    "alt": "Letter-shaped platter covered in rows of colourful gummy candy",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-candy-letter-platter-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "30 cm long"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "30 cm long"
+     }
+    ],
+    "price": "600.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Candy Letter Platter | À La Porte",
+   "description": "Their letter in rainbow rows of gummies and sweets. A party favourite."
+  }
+ },
+ {
+  "title": "Chocolate Box",
+  "handle": "chocolate-box",
+  "productType": "Sweets",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "sweets",
+   "gifts",
+   "occasions"
+  ],
+  "descriptionHtml": "<p>A towering gift box of favourite chocolates and treats, with balloons, ribbons and space for their photos and a personal message.</p><p>Send us the photos and your note when you order; we’ll style the colours to the occasion.</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114643_8d38bac8-a2d2-44f4-8206-f7ee2500b1b1.png",
+    "alt": "Chocolate gift box with balloons, chocolate bars and personal photo cards",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-chocolate-box-1.png"
+   },
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114646_630e98c1-b86d-4311-b9a8-13c65f0493da.png",
+    "alt": "Chocolate gift box in turquoise and pink with balloons and chocolate bars",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-chocolate-box-2.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "Large"
+     },
+     {
+      "name": "X-Large"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "Large"
+     }
+    ],
+    "price": "3200.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "X-Large"
+     }
+    ],
+    "price": "3500.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 2
+   }
+  ],
+  "seo": {
+   "title": "Chocolate Box | À La Porte",
+   "description": "A towering gift box of favourite chocolates and treats, with balloons, ribbons and space for their photos and a personal message."
+  }
+ },
+ {
+  "title": "Breakfast Basket",
+  "handle": "breakfast-basket",
+  "productType": "Basket",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "baskets",
+   "breakfast",
+   "gifts"
+  ],
+  "descriptionHtml": "<p>A picnic basket packed for a perfect morning: fresh sandwiches and salad, fruit, juice, honey and jam, pastries and little treats, on a gingham cloth.</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114652_42a74bdc-bf5c-4446-8021-05342deffe1c.png",
+    "alt": "Small breakfast basket with bagel sandwich, salad, juice and snacks",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-breakfast-basket-2.png"
+   },
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114650_04683613-6c3c-44cb-8e60-bcdc36191ac1.png",
+    "alt": "Medium breakfast basket with sandwiches, fresh fruit, juice and treats",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-breakfast-basket-1.png"
+   },
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114647_2421f1d9-7c0c-4c34-a905-798194eb6122.png",
+    "alt": "Large breakfast basket with fruit, sandwiches, yoghurt, juice and treats",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-breakfast-basket-3.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "Small"
+     },
+     {
+      "name": "Medium"
+     },
+     {
+      "name": "Large"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "Small"
+     }
+    ],
+    "price": "1850.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1,
+    "file": {
+     "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114652_42a74bdc-bf5c-4446-8021-05342deffe1c.png",
+     "alt": "Small breakfast basket with bagel sandwich, salad, juice and snacks",
+     "contentType": "IMAGE",
+     "filename": "a-la-porte-breakfast-basket-2.png"
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "Medium"
+     }
+    ],
+    "price": "2250.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 2,
+    "file": {
+     "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114650_04683613-6c3c-44cb-8e60-bcdc36191ac1.png",
+     "alt": "Medium breakfast basket with sandwiches, fresh fruit, juice and treats",
+     "contentType": "IMAGE",
+     "filename": "a-la-porte-breakfast-basket-1.png"
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "Large"
+     }
+    ],
+    "price": "2700.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 3,
+    "file": {
+     "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114647_2421f1d9-7c0c-4c34-a905-798194eb6122.png",
+     "alt": "Large breakfast basket with fruit, sandwiches, yoghurt, juice and treats",
+     "contentType": "IMAGE",
+     "filename": "a-la-porte-breakfast-basket-3.png"
+    }
+   }
+  ],
+  "seo": {
+   "title": "Breakfast Basket | À La Porte",
+   "description": "A picnic basket packed for a perfect morning: fresh sandwiches and salad, fruit, juice, honey and jam, pastries and little treats, on a gingham cloth."
+  }
+ },
+ {
+  "title": "Fruit Basket",
+  "handle": "fruit-basket",
+  "productType": "Basket",
+  "vendor": "À La Porte",
+  "status": "ACTIVE",
+  "tags": [
+   "baskets",
+   "fruit",
+   "gifts"
+  ],
+  "descriptionHtml": "<p>A large wicker basket overflowing with fresh fruit (pineapple, apples, citrus, grapes, kiwi and berries), dotted with golden chocolates.</p><p><strong>Size:</strong> Large</p>",
+  "files": [
+   {
+    "originalSource": "https://d8j0ntlcm91z4.cloudfront.net/user_3EaEsP05YCY3d2TwBoM3r1AcKFl/hf_20261201_114654_41aab659-c6a1-4ae5-899f-735b05f73da0.png",
+    "alt": "Large wicker fruit basket with pineapple, apples, oranges, grapes and gold chocolates",
+    "contentType": "IMAGE",
+    "filename": "a-la-porte-fruit-basket-1.png"
+   }
+  ],
+  "productOptions": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "name": "Large"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Size",
+      "name": "Large"
+     }
+    ],
+    "price": "3000.00",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    },
+    "inventoryPolicy": "CONTINUE",
+    "position": 1
+   }
+  ],
+  "seo": {
+   "title": "Fruit Basket | À La Porte",
+   "description": "A large wicker basket overflowing with fresh fruit (pineapple, apples, citrus, grapes, kiwi and berries), dotted with golden chocolates."
+  }
+ }
+]

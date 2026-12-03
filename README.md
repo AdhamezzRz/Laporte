@@ -80,3 +80,7 @@ sizes, prices (EGP) and add-ons, the add-ons panel, and "How to order" with the 
 RGB, for sharing on WhatsApp/Instagram and office printing (no bleed). `Menu_Preview.jpg` shows all pages.
 Source: `source/store/menu_pdf/` (`python3 menu_pdf.py && node render_menu.js`); prices and copy come from
 `source/store/menu.json` and `source/store/products.py`.
+
+## Client announcement (rebrand)
+`10_Client_Announcement/`: `ALaPorte_New_Look_1080x1350.png` (image to send with the message) and `WhatsApp_Message.txt`
+(English + Egyptian Arabic, with the website, Instagram and Facebook links). Source: `source/v2/announce.py`.

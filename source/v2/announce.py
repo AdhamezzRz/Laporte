@@ -38,10 +38,9 @@ def html():
     <div class="pic"><img src="{PHOTO}"></div>
   </div>
   <div class="step"></div>
-  <div class="abs script tc" style="top:936px;font-size:112px">A new look</div>
-  <div class="abs ci tc" style="top:1058px;font-size:50px;line-height:1">at the same door.</div>
-  <div class="abs ar tc" style="top:1126px;font-size:40px;line-height:1.2;opacity:.95">نيو لوك… على نفس الباب</div>
-  <div class="abs lab tc" style="top:1222px;font-size:16px;opacity:.8">Order online · @a.la.porte</div>
+  <div class="abs script tc" style="top:952px;font-size:118px">A new look</div>
+  <div class="abs ci tc" style="top:1082px;font-size:54px;line-height:1">at the same door.</div>
+  <div class="abs lab tc" style="top:1200px;font-size:16px;opacity:.8">Order online · @a.la.porte</div>
   <div class="abs" style="left:150px;top:430px">{sparkle(46, CR, 4)}</div>
   <div class="abs" style="right:150px;top:600px">{sparkle(30, CR, 5, 14)}</div>
   <div class="abs" style="left:180px;top:800px">{sparkle(22, CR, 6, -10)}</div>
